@@ -1,0 +1,23 @@
+ASSET GUIDE
+
+PHOTOS
+public/images/
+- deepa-portrait-1.png
+- deepa-birthday-poster.png
+- deepa-portrait-2.png
+- deepa-portrait-3.png
+- deepa-floral-poster.png
+- panda-birthday.png
+
+BALLOON VIDEO REVEALS
+public/videos/
+- balloon-1.mp4
+- balloon-2.mp4
+- balloon-3.mp4
+- balloon-4.mp4
+
+MUSIC SLOTS (add your own MP3 files)
+public/music/
+- panda-surprise.mp3
+- photo-surprise.mp3
+- birthday-music.mp3 (optional)
